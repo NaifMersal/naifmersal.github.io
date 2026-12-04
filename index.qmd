@@ -14,11 +14,20 @@ listing:
   sort-ui: false
   filter-ui: false
   max-items: 5
+include-in-header:
+  - text: |
+      <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person",
+       "name":"Naif Mersal","alternateName":["Naif Al-Mehmadi","نايف مرسال","نايف المحمادي"],
+       "url":"https://naifmersal.github.io",
+       "jobTitle":"AI Instructor","worksFor":{"@type":"Organization","name":"SDAIA Academy"},
+       "sameAs":["https://github.com/NaifMersal","https://www.linkedin.com/in/naif-al-mehmadi"]}
+      </script>
 ---
 
 ::: {.ink-hero}
 [Naif Mersal]{.ink-mark}
-[نايف المحمادي]{.ink-mark-ar lang="ar" dir="rtl"}
+[نايف مرسال]{.ink-mark-ar lang="ar" dir="rtl"}
 
 [AI instructor · Efficient inference · Arabic-language AI]{.ink-role}
 :::
@@ -29,6 +38,9 @@ can be served. I'm also interested in Arabic-language AI.
 
 I'm an AI instructor at SDAIA Academy, where I write and teach AI courses:
 800+ contact hours, 1,200+ trainees, from developers to non-technical staff.
+
+I'm Naif Al-Mehmadi ([نايف المحمادي]{lang="ar"}); friends call me Mersal
+([مرسال]{lang="ar"}), the name I use here.
 
 ## Posts & tutorials
 
