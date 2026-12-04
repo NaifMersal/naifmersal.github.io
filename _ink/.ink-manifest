@@ -1,0 +1,17 @@
+figures/fonts/IBMPlexMono-Medium.ttf
+figures/fonts/IBMPlexMono-Regular.ttf
+figures/fonts/IBMPlexSans-Bold.ttf
+figures/fonts/IBMPlexSans-Italic.ttf
+figures/fonts/IBMPlexSans-Medium.ttf
+figures/fonts/IBMPlexSans-Regular.ttf
+figures/fonts/IBMPlexSans-SemiBold.ttf
+figures/fonts/IBMPlexSansArabic-Bold.ttf
+figures/fonts/IBMPlexSansArabic-Medium.ttf
+figures/fonts/IBMPlexSansArabic-Regular.ttf
+figures/fonts/IBMPlexSansArabic-SemiBold.ttf
+figures/fonts/OFL.txt
+figures/ink_palette.py
+site/favicon.svg
+site/ink-dark.scss
+site/ink-light.scss
+thumbnail/thumbnail.html
