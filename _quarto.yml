@@ -9,9 +9,10 @@ project:
 website:
   title: "Naif Mersal"
   description: "AI instructor at SDAIA Academy, interested in mathematics, optimization, efficient inference and Arabic-language AI."
-  image: logo.png
+  image: /logo.png
+  open-graph: true
   site-url: "https://naifmersal.github.io"
-  favicon: _ink/site/favicon.svg
+  favicon: logo.svg
 
   navbar:
     right:

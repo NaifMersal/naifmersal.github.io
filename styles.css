@@ -19,6 +19,16 @@ main dl dd { margin-inline-start: 0; color: var(--ink-ink2); }
 #listing-recent-posts td.listing-title a { font-weight: 500; }
 main dl dt a { font-weight: 600; }
 
-/* No accent tile after the name (navbar and homepage hero). */
+/* The navbar mark shares the existing home link with the wordmark. */
+.navbar-brand .navbar-title::before {
+  content: "";
+  display: inline-block;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-inline-end: 0.45rem;
+  vertical-align: middle;
+  background: url("logo.svg") center / contain no-repeat;
+}
+
 .navbar-brand .navbar-title::after,
 .ink-mark::after { display: none; }
