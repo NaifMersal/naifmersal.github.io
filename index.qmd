@@ -39,9 +39,6 @@ can be served. I'm also interested in Arabic-language AI.
 I'm an AI instructor at SDAIA Academy, where I write and teach AI courses:
 800+ contact hours, 1,200+ trainees, from developers to non-technical staff.
 
-I'm Naif Al-Mehmadi ([نايف المحمادي]{lang="ar"}); friends call me Mersal
-([مرسال]{lang="ar"}), the name I use here.
-
 ## Posts & tutorials
 
 ::: {#recent-posts}
